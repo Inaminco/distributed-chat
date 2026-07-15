@@ -1,0 +1,23 @@
+# Build outputs
+*.o
+*.exe
+*.out
+
+# Server and client binaries
+server/chat_server
+client/chat_client
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Debug files
+*.dSYM/
+*.pdb
